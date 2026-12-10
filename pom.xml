@@ -65,6 +65,8 @@ POSSIBILITY OF SUCH DAMAGE.
 
     <stfSuite>pollerTests</stfSuite><!-- alias -->
     <build.java.runStf.suite>${stfSuite}</build.java.runStf.suite><!-- property -->
+    <!-- Needs lockss-legacy repository for lockss-plugins -->
+    <repository.enabled.lockss-legacy>true</repository.enabled.lockss-legacy>
   </properties>
 
   <dependencies>
